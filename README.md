@@ -18,7 +18,6 @@ The target variable is `Assignment_Delay_Frequency`, which consists of three cat
 | Total | 500 | 100.0% |
 
 ## 3. Development Environment
-
 | Software / Library | Version |
 |--------------------|---------|
 | Python | 3.14.3 |
@@ -31,7 +30,6 @@ The target variable is `Assignment_Delay_Frequency`, which consists of three cat
 The implementation uses a Jupyter Notebook within PyCharm.
 
 ## 4. Methodology
-
 The implementation consists of the following stages.
 
 1. Data loading and quality assessment
@@ -58,7 +56,6 @@ Four machine learning classifiers are evaluated alongside a baseline classifier.
 Macro F1 is the primary evaluation metric because it gives equal weight to each class regardless of its frequency.
 
 ## 6. Experimental Results
-
 The following results are obtained from the independent test set of 100 records.
 
 | Model | Accuracy | Macro Precision | Macro Recall | Macro F1 |
