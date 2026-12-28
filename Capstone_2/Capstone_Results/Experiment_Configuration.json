@@ -1,0 +1,35 @@
+{
+    "Software Versions": {
+        "Python": "3.14.3",
+        "Pandas": "3.1.2",
+        "NumPy": "2.5.5",
+        "Matplotlib": "3.11.2",
+        "Scikit-learn": "1.10.0",
+        "Joblib": "1.6.0"
+    },
+    "Dataset": {
+        "Total Records": 500,
+        "Total Attributes": 23,
+        "Number of Predictors": 19,
+        "Target Variable": "Assignment_Delay_Frequency",
+        "Class Labels": [
+            "Rarely",
+            "Sometimes",
+            "Often"
+        ]
+    },
+    "Experimental Settings": {
+        "Training Records": 400,
+        "Testing Records": 100,
+        "Train-Test Split": "80:20",
+        "Random State": 42,
+        "Cross-Validation Folds": 5,
+        "Feature Selection": "Mutual Information",
+        "Feature Subsets": [
+            8,
+            19
+        ],
+        "Primary Evaluation Metric": "Macro F1",
+        "Selected Model": "LR"
+    }
+}

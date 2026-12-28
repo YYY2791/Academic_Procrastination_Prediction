@@ -1,0 +1,6 @@
+Model,Selected Features,Total Predictions,Matching Predictions,Verification Status
+Baseline,19,100,100,PASS
+LR,19,100,100,PASS
+DT,8,100,100,PASS
+RF,8,100,100,PASS
+SVM,19,100,100,PASS

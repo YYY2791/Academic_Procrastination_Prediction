@@ -1,0 +1,20 @@
+Rank,Feature,Mutual Information Score
+1,Notifications_Per_Day,0.40610728469482127
+2,Average_Session_Minutes,0.23879722106512924
+3,Distraction_Count_Per_Session,0.1640683795015041
+4,Phone_Checks_Per_Hour,0.1258244249506152
+5,Daily_Screen_Time_Hours,0.0932647182066948
+6,Social_Media_Hours,0.07516015941297471
+7,Concentration_Score,0.07317024313967901
+8,Study_Hours_Per_Day,0.05391148387401801
+9,Study_Sessions_Per_Day,0.04884382415913596
+10,Self_Reported_Productivity,0.0440892365829971
+11,Entertainment_Hours,0.016348844109446814
+12,Age,0.015863185795889752
+13,Sleep_Hours,0.015428048764756896
+14,Most_Distracting_App,0.00634625467871662
+15,Uses_Focus_Mode,0.003276902556861333
+16,Multitasks_While_Studying,0.002313355333810496
+17,Education_Level,0.0008244559449235994
+18,Uses_Study_Timer,0.00037827329243789176
+19,Gaming_Hours,0.0

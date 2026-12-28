@@ -1,0 +1,6 @@
+Model,Mean Macro F1,Standard Deviation,Best Parameters
+Baseline,0.24868766404199474,0.0016072767341096985,{'select__k': 19}
+LR,0.4853070665138016,0.07897778448540545,"{'model__alpha': 1, 'select__k': 19}"
+DT,0.48021325447908475,0.10172103963034808,"{'model__max_depth': 4, 'select__k': 8}"
+RF,0.4380964402946095,0.022637488689484446,"{'model__min_samples_leaf': 4, 'select__k': 8}"
+SVM,0.46888523236910756,0.06013889418523846,"{'model__C': 10, 'select__k': 19}"
