@@ -97,9 +97,11 @@ All project files are stored in the `Capstone_2` directory.
 3. Configure the Python environment with the required libraries.
 4. Open Capstone_II.ipynb.
 5. Ensure that the dataset is located in the same directory as the notebook.
-6. Run all notebook cells sequentially.
-
+6. Restart the notebook kernel to clear previous execution states.
+7. Select Run All to execute all notebook cells sequentially.
 The experimental outputs are generated in the Capstone_Results directory. Running the export cells replaces the existing local result files.
+
+The software versions and experimental settings are recorded in Experiment_Configuration.json.
 
 ## 9. Model Verification
 
